@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Race Mechanics</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:2em auto;background:#0d1117;color:#c9d4e0}a{color:#ffb347}code{background:#1c2330;padding:1px 4px}</style></head>
+<body><p><a href="index.html">&larr; Wiki</a></p>
+<h1>Race Mechanics</h1>
+<ul>
+<li><strong>Controls:</strong> W/Up throttle, S/Down brake, A/D or arrows steer. R restarts after the finish.</li>
+<li><strong>Car selection:</strong> arrows or 1-9 on the title screen; Tab toggles track.</li>
+<li><strong>Physics:</strong> acceleration from real power-to-weight (bhp/mass), quadratic-ish drag, speed-sensitive steering, off-track grass slowdown (~60% drag).</li>
+<li><strong>Race:</strong> 3 rivals + player, 2 laps, standing-start countdown, position tracked by lap+progress.</li>
+<li><strong>AI:</strong> rivals follow a lookahead point on the racing line at ~85% pace with per-car variation.</li>
+<li><strong>Win:</strong> finish all laps; final classification by finish order.</li>
+</ul>
+<p>All simulation is deterministic-friendly pure JS (<code>game/js/sim.js</code>) so the headless Node smoke test exercises the same code the browser runs.</p></body></html>
